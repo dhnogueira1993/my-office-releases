@@ -1,0 +1,4 @@
+- Versão para Windows, com instalador próprio
+- Botão de atualizações no topo: procura versão nova na hora e mostra o que mudou em cada uma
+- O app se atualiza com um clique e os agentes voltam na mesma conversa
+- Avisa quando o Git não está instalado

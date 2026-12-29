@@ -1,0 +1,19 @@
+{
+  "version": "0.2.0",
+  "notes": "[{\"versao\":\"0.2.0\",\"data\":\"2026-12-29\",\"itens\":[\"Versão para Windows, com instalador próprio\",\"Botão de atualizações no topo: procura versão nova na hora e mostra o que mudou em cada uma\",\"O app se atualiza com um clique e os agentes voltam na mesma conversa\",\"Avisa quando o Git não está instalado\"]},{\"versao\":\"0.1.0\",\"data\":\"2026-12-28\",\"itens\":[\"Primeira versão, para Mac: visões Foco, Mural, Esteira e Escritório\",\"Agentes do Claude Code e do Codex, por assinatura ou chave de API\",\"Aba Mudanças, pausa automática e \\\"Recomeçar leve\\\"\"]}]",
+  "pub_date": "2026-12-29T21:29:22.131Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRclhmNjNjY29GSXpTeUlEYzNQaStwano4VEJ0UzBXNS9BUUE2WDdTQjNLVC8yR2dEdnRFMCtMSGtJaWRUellZTXB5WVFIT2d5OUlXYjlrMDBKS1NjK0VKR3VqK0dCbFFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTc5NDM4CWZpbGU6TWV1IEVzY3JpdG9yaW8uYXBwLnRhci5negl2ZXJzaW9uOjAuMi4wClFCVVFUc1BJMTlYTXh2V3BLams1eEpVVzJyT0ZZbTZWenFDOGJxTG5MSEFjdzBQeE5QemJwNFZELzFnc2x6WS9HZkMvanRqMS9qSmh4QWtDc3RsL0N3PT0K",
+      "url": "https://github.com/dhnogueira1993/my-office-releases/releases/download/v0.2.0/Meu-Escritorio.app.tar.gz"
+    },
+    "darwin-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRclhmNjNjY29GSXpTeUlEYzNQaStwano4VEJ0UzBXNS9BUUE2WDdTQjNLVC8yR2dEdnRFMCtMSGtJaWRUellZTXB5WVFIT2d5OUlXYjlrMDBKS1NjK0VKR3VqK0dCbFFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTc5NDM4CWZpbGU6TWV1IEVzY3JpdG9yaW8uYXBwLnRhci5negl2ZXJzaW9uOjAuMi4wClFCVVFUc1BJMTlYTXh2V3BLams1eEpVVzJyT0ZZbTZWenFDOGJxTG5MSEFjdzBQeE5QemJwNFZELzFnc2x6WS9HZkMvanRqMS9qSmh4QWtDc3RsL0N3PT0K",
+      "url": "https://github.com/dhnogueira1993/my-office-releases/releases/download/v0.2.0/Meu-Escritorio.app.tar.gz"
+    },
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRclhmNjNjY29GSXhvaUU3cHRYZWp0RXJwZ05kTzBmZmJ1dHVFYVBRSjBaSmJ5TnRRejd5NThNbDRuMGJVRktyTmlGbnlNNm1FU2ZCdGRQOUlYSmtjZk5tMzB2VVM1ZndRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTc5Njc1CWZpbGU6TWV1IEVzY3JpdG9yaW9fMC4yLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMi4wCmJjajNoWFlndDN1Y3ljZUhDSGl6dWdXYjlyT1JvcDA5TkQ0dDZDbGNXMGEwWnh3QjF4dzJUM1dyakJ6K25ndk5qVndRbFZiazgxaWUvaEJydFYvK0N3PT0K",
+      "url": "https://github.com/dhnogueira1993/my-office-releases/releases/download/v0.2.0/Meu-Escritorio_0.2.0_x64-setup.exe"
+    }
+  }
+}
